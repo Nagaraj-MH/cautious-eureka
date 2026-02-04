@@ -59,7 +59,7 @@ const Login = () => {
                 </div>
                 <div style={{ marginBottom: '5px' }}>
                     <span className="badge badge-warning">Doctor</span>
-                    <span style={{ marginLeft: '5px' }}>john@gmail.com / 123456</span>
+                    <span style={{ marginLeft: '5px' }}>mike@gmail.com / 123456</span>
                 </div>
             </div>
         </div>
